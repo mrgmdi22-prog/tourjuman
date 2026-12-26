@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tourjuman.com/sitemap.xml
