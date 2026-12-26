@@ -64,16 +64,12 @@ a:hover{color:#5C3F08}
 @media(min-width:940px){.hero .in{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr)}}
 .word{position:relative;max-width:640px;margin:0 auto;aspect-ratio:1700/788}
 .word img{position:absolute;inset:0;width:100%;height:100%}
-/* لؤلؤ، ثم ذهب، ثم الأرض، ثم سماء الليل، ثم يعود اللؤلؤ */
-.word .pe{animation:pe 32s step-end infinite}
-.word .au{filter:brightness(.86) saturate(1.15);opacity:0;animation:au 32s ease-in-out infinite}
-.word .place{opacity:0;animation:place 32s ease-in-out infinite}
-.word .night{position:absolute;inset:0;opacity:0;animation:night 32s ease-in-out infinite}
+/* الأرض، ثم سماء الليل، ثم الذهب، ثم تعود الأرض */
+.word .night{position:absolute;inset:0;opacity:0;animation:night 24s ease-in-out infinite}
 .word .stars{animation:twinkle 2.6s ease-in-out infinite alternate}
-@keyframes pe{0%{opacity:1}32%{opacity:0}90%,100%{opacity:1}}
-@keyframes au{0%,24%{opacity:0}31%,52%{opacity:1}53%,100%{opacity:0}}
-@keyframes place{0%,44%{opacity:0}51%,74%{opacity:1}75%,100%{opacity:0}}
-@keyframes night{0%,66%{opacity:0}73%,91%{opacity:1}99%,100%{opacity:0}}
+.word .au{filter:brightness(.86) saturate(1.15);opacity:0;animation:au 24s ease-in-out infinite}
+@keyframes night{0%,24%{opacity:0}33%,64%{opacity:1}65%,100%{opacity:0}}
+@keyframes au{0%,55%{opacity:0}64%,90%{opacity:1}100%{opacity:0}}
 @keyframes twinkle{from{opacity:1}to{opacity:.3}}
 /* تبويبات الصيغ */
 .tabs{display:flex;flex-wrap:wrap;gap:14px 12px}

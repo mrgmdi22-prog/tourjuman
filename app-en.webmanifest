@@ -1,0 +1,33 @@
+{
+ "id": "/index-en.html",
+ "name": "TourJuman | A platform for crafting tourism stories",
+ "short_name": "TourJuman",
+ "description": "A platform for crafting tourism stories",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "index-en.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4EAD6",
+ "theme_color": "#E6D6B8",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
