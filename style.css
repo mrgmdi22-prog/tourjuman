@@ -100,3 +100,10 @@ legend{padding:0;font-size:clamp(33px,4.4vw,46px);font-weight:700;line-height:1.
 @media(max-width:600px){.tabs{width:100%}.tabs button{flex:1 1 40%;padding-inline:10px}.hero .btn{width:100%}.head{justify-content:center}.head nav{justify-content:center;gap:0 18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media print{.head,.foot,.noprint{display:none!important}body{background:#fff}.sheet{padding:0}}
+/* الجولات */
+.tour{padding-block:clamp(36px,5vw,60px);scroll-margin-top:0}
+.tour h2,.mid{font-size:clamp(33px,4vw,46px)}
+.tourlinks{gap:4px 24px}.tourlinks a{padding:8px 0;font-weight:700}
+.facts{display:flex;flex-wrap:wrap;gap:4px 26px;font:600 19px/1.8 var(--ui);color:var(--green)}
+.dots li{position:relative;padding-inline-start:26px}
+.dots li::before{content:"";position:absolute;inset-inline-start:4px;top:.8em;width:9px;height:9px;border-radius:50%;background:var(--gold)}
