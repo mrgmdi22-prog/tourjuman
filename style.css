@@ -112,10 +112,6 @@ a:hover{color:#5C3F08}
 .list a:hover strong{color:var(--gold);text-decoration:underline}
 .pull{font:700 clamp(28px,3.4vw,42px)/1.75 var(--amiri);color:var(--gold);max-width:21em;text-wrap:balance}
 .dusk{width:100%;height:clamp(220px,36vw,460px);object-fit:cover;object-position:50% 42%}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 30px;padding-block:26px 36px;font:600 18px/1.6 var(--ui)}
-footer{box-shadow:0 0 0 100vmax var(--silk);clip-path:inset(0 -100vmax);background:var(--silk)}
-.foot a,.foot span{padding:9px 0}
-.foot div{display:flex;flex-wrap:wrap;gap:0 24px}
 /* الورشة */
 .shop{max-width:780px}
 .bar{height:14px;background:#fff;border-radius:99px;box-shadow:inset 0 2px 4px #8a6a2a55;overflow:hidden;margin:18px 0 8px}
@@ -142,7 +138,7 @@ legend{padding:0;font-size:clamp(33px,4.4vw,46px);font-weight:700;line-height:1.
 .gaps li{padding:6px 0}
 @media(max-width:600px){.tabs{width:100%}.tabs button{flex:1 1 40%;padding-inline:10px}.hero .btn{width:100%}.hero .row{gap:16px}.head{justify-content:center}.head nav{justify-content:center;gap:0 18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media print{.head,.foot,.noprint{display:none!important}body{background:#fff}.sheet{padding:0}}
+@media print{.sign,.noprint{display:none!important}body{background:#fff}.sheet{padding:0}}
 /* الجولات */
 .tour{padding-block:clamp(36px,5vw,60px);scroll-margin-top:0}
 .tour h2,.mid{font-size:clamp(33px,4vw,46px)}

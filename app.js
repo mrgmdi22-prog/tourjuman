@@ -8,8 +8,8 @@ if(views.length){
     let id=location.hash.slice(1); id=old[id]||id;
     const v=views.find(x=>x.id==='v-'+id)||views[0]; id=v.id.slice(2);
     views.forEach(x=>x.classList.toggle('on',x===v));
-    one('.back').hidden=id==='home'; document.body.dataset.at=id;
-    all('.dock a').forEach(a=>{const on=a.dataset.tab===(id==='contact'?'contact':'home');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+    one('.back').hidden=id==='home'; document.body.dataset.at=id; id==='name'?one('.who').setAttribute('aria-current','page'):one('.who').removeAttribute('aria-current');
+    all('.dock a').forEach(a=>{const on=a.dataset.tab===(id==='contact'?'contact':id==='name'?'':'home');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
     document.title=id==='home'?base:v.dataset.title+' | '+base.split(' | ')[0];
     lang.setAttribute('href',langBase+(id==='home'?'':'#'+id));
     scrollTo({top:0,behavior:'instant'});
